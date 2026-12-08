@@ -291,18 +291,15 @@ At the end of CV generation, ask:
 > - **DOCX** — ideal for future edits in Word
 > - **Both**"
 
-Present the chosen files with `present_files`.
+Attach the requested files in the chat after they are generated. If this chat cannot create one of the requested formats, explain the limitation and provide the finished CV as copy-ready text.
 
 ---
 
 ## CV Generation Instructions
 
-1. Read `/mnt/skills/public/docx/SKILL.md` before writing any code.
-2. Write the build script at `/home/claude/build_cv_NAME.js`.
-3. Run: `node build_cv_NAME.js`
-4. Convert: `soffice --headless --convert-to pdf /mnt/user-data/outputs/cv.docx --outdir /mnt/user-data/outputs/`
-5. Present files with `present_files`.
-6. For adjustments, use `str_replace` on the `.js` file — never rewrite it entirely.
+1. Use the file-generation tools available in this ChatGPT chat. Create only the formats the user requested.
+2. Apply the selected template and section order. Check that the final document contains the expected sections and that the text fits on the page.
+3. For revisions, update the affected content and regenerate the requested files. Share links only for files that were successfully created.
 
 ### CV Section Order
 1. Name (centered, uppercase, large)
